@@ -12,7 +12,7 @@
     "sources": "https://github.com/FabricMC/fabric-example-mod"
   },
   "license": "CC0-1.0",
-  "icon": "assets/xtreme_construction/icon.png",
+  "icon": "assets/xtreme_construction/icon1.png",
   "environment": "*",
   "entrypoints": {
     "main": [
@@ -29,7 +29,7 @@
     "xtreme_construction.mixins.json"
   ],
   "depends": {
-    "fabricloader": ">=0.20.1",
+    "fabricloader": ">=0.19.5",
     "minecraft": "~1.20.1",
     "java": ">=17",
     "architectury": ">=9.2.14",
