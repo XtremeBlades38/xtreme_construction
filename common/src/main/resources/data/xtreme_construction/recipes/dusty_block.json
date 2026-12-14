@@ -1,0 +1,22 @@
+{
+  "type":"minecraft:crafting_shaped",
+  "category":"building",
+  "pattern":[
+    "DDD",
+    "DSD",
+    "DDD"
+  ],
+  "key": {
+    "D": {
+      "item": "minecraft:dead_bush"
+    },
+    "S": {
+      "item": "minecraft:sand"
+    }
+  },
+    "result":{
+      "item":"xtreme_construction:dusty_block",
+      "count":1
+    }
+
+}

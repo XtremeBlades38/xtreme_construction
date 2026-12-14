@@ -1,0 +1,23 @@
+{
+  "block.xtreme_construction.paved_block_1": "Paved Block 1",
+  "block.xtreme_construction.dusty_block": "Dusty Block",
+  "block.xtreme_construction.white_tiles": "White Tiles",
+  "itemGroup.xtreme_construction.building": "Building",
+  "itemGroup.xtreme_construction.tiles": "Tiles",
+
+  "block.xtreme_construction.orange_tiles": "Orange Tiles",
+  "block.xtreme_construction.magenta_tiles": "Magenta Tiles",
+  "block.xtreme_construction.light_blue_tiles": "Light Blue Tiles",
+  "block.xtreme_construction.yellow_tiles": "Yellow Tiles",
+  "block.xtreme_construction.lime_tiles": "Lime Tiles",
+  "block.xtreme_construction.pink_tiles": "Pink Tiles",
+  "block.xtreme_construction.gray_tiles": "Gray Tiles",
+  "block.xtreme_construction.light_gray_tiles": "Light Gray Tiles",
+  "block.xtreme_construction.cyan_tiles": "Cyan Tiles",
+  "block.xtreme_construction.purple_tiles": "Purple Tiles",
+  "block.xtreme_construction.blue_tiles": "Blue Tiles",
+  "block.xtreme_construction.brown_tiles": "Brown Tiles",
+  "block.xtreme_construction.green_tiles": "Green Tiles",
+  "block.xtreme_construction.red_tiles": "Red Tiles",
+  "block.xtreme_construction.black_tiles": "Black Tiles"
+}

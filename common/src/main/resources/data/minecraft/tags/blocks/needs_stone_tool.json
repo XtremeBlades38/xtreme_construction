@@ -1,0 +1,22 @@
+{
+  "replace": false,
+  "values": ["xtreme_construction:paved_block_1",
+
+    "xtreme_construction:white_tiles",
+    "xtreme_construction:orange_tiles",
+    "xtreme_construction:magenta_tiles",
+    "xtreme_construction:light_blue_tiles",
+    "xtreme_construction:yellow_tiles",
+    "xtreme_construction:lime_tiles",
+    "xtreme_construction:pink_tiles",
+    "xtreme_construction:gray_tiles",
+    "xtreme_construction:light_gray_tiles",
+    "xtreme_construction:cyan_tiles",
+    "xtreme_construction:purple_tiles",
+    "xtreme_construction:blue_tiles",
+    "xtreme_construction:brown_tiles",
+    "xtreme_construction:green_tiles",
+    "xtreme_construction:red_tiles",
+    "xtreme_construction:black_tiles"
+  ]
+}

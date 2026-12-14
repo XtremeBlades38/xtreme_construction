@@ -1,0 +1,20 @@
+{
+  "type":"minecraft:crafting_shaped",
+  "category":"building",
+  "pattern":[
+    "QQ ",
+    "QQ "
+
+  ],
+  "key": {
+    "Q": {
+      "item": "minecraft:yellow_concrete"
+    }
+
+  },
+  "result":{
+    "item":"xtreme_construction:yellow_tiles",
+    "count":4
+  }
+
+}

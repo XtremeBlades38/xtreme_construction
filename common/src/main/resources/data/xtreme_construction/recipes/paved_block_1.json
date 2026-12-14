@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "YWY",
+    "SSS",
+    "SSS"
+  ],
+  "key": {
+    "Y": {
+      "item": "minecraft:yellow_wool"
+    },
+    "W": {
+      "item": "minecraft:white_wool"
+    },
+    "S": {
+      "item": "minecraft:stone"
+    }
+  },
+    "result": {
+      "item": "xtreme_construction:paved_block_1",
+      "count": 1
+    }
+
+}

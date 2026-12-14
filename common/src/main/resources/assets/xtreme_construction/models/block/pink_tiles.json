@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "xtreme_construction:block/pink_concrete_tiles"
+  }
+}

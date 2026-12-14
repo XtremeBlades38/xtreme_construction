@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "xtreme_construction:block/paved_block_1_b"
+    },
+    "facing=east": {
+      "model": "xtreme_construction:block/paved_block_1_b",
+      "y": 90
+    },
+    "facing=west": {
+      "model": "xtreme_construction:block/paved_block_1_b",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "xtreme_construction:block/paved_block_1_b",
+      "y": 180
+    }
+  }
+}

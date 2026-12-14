@@ -1,0 +1,39 @@
+# Project exclude paths
+/.gradle/
+/build/
+/common/build/
+/common/build/classes/java/main/
+/fabric/.gradle/
+/fabric/build/
+/fabric/build/classes/java/main/
+# Gradle & Build Artifacts
+.gradle/
+build/
+out/
+classes/
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# Minecraft Runtime & Test Worlds
+run/
+logs/
+crash-reports/
+saves/
+mods/
+config/
+*.log
+
+# IDE Files (IntelliJ IDEA, Eclipse, VS Code)
+.idea/
+*.iml
+*.ipr
+*.iws
+.settings/
+.project
+.classpath
+.vscode/
+*.code-workspace
+
+# OS-Generated Files
+.DS_Store
+Thumbs.db

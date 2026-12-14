@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures":
+  { "top": "xtreme_construction:block/pave" ,
+   "bottom": "xtreme_construction:block/stone" ,
+   "side": "xtreme_construction:block/stone" }
+}

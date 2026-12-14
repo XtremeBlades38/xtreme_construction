@@ -1,0 +1,20 @@
+{
+  "type":"minecraft:crafting_shaped",
+  "category":"building",
+  "pattern":[
+    "KK ",
+    "KK "
+
+  ],
+  "key": {
+    "K": {
+      "item": "minecraft:light_blue_concrete"
+    }
+
+  },
+  "result":{
+    "item":"xtreme_construction:light_blue_tiles",
+    "count":4
+  }
+
+}
